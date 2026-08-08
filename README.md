@@ -3,8 +3,6 @@
 A production-style phishing detection web app built with Flask (API) and React (Vite + Tailwind), featuring JWT auth, URL analysis, history, and a modern dashboard UI.
 
 
-## Demo Video
-https://github.com/user-attachments/assets/65b2366a-aba5-487e-98a3-6ceb0a553d60
 
 
 ## Tech
