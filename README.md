@@ -1,4 +1,4 @@
-# 🛡️ Phishing Defender
+# 🛡️ Phishing Detection
 
 A production-style phishing detection web app built with Flask (API) and React (Vite + Tailwind), featuring JWT auth, URL analysis, history, and a modern dashboard UI.
 
